@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,60:0E3A5C,100:00D4FF&height=190&section=header&text=The%20Last%20Spark&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=Apple%20Swift%20Student%20Challenge%202026%20Winner%20%C2%B7%20SwiftUI&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="The Last Spark"/>
+
+</div>
+
 # The Last Spark
 
 **Apple Swift Student Challenge 2026 Winner**
@@ -11,12 +17,13 @@ A sci-fi arcade dodge game built entirely with **SwiftUI** for iOS and iPadOS. N
 
 ---
 
-## Screenshots / Gameplay
+## App Icon & Preview
 
-<!-- Replace with actual screenshots or a GIF inside docs/ -->
-| Title / Menu | Story Mode | Endless Gameplay |
-| :---: | :---: | :---: |
-| ![Menu](docs/menu.png) | ![Story](docs/story.png) | ![Gameplay](docs/gameplay.png) |
+<div align="center">
+  <img src="Assets.xcassets/AppIcon.appiconset/App_Logo.jpeg" width="200" alt="The Last Spark App Icon" />
+  <br/>
+  <sub><b>The Last Spark — App Icon</b> · Add Xcode Simulator gameplay screenshots to <code>docs/</code> to showcase Story &amp; Endless modes.</sub>
+</div>
 
 ---
 
